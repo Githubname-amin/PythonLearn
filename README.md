@@ -1,23 +1,5 @@
-# Python项目
+# Python 复习
 
-这是一个Python项目的基础结构。
+从头过一遍基础，适合基础初学者。
 
-## 安装依赖
-```bash
-pip install -r requirements.txt
-```
-
-## 运行项目
-```bash
-python main.py
-```
-
-## 项目结构
-```
-.
-├── README.md
-├── requirements.txt
-├── main.py
-└── src/
-    └── __init__.py
-``` 
+前面部分文件夹为基础内容复习，后续以一个项目为目标实现。
